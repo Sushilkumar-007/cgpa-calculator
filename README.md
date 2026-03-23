@@ -66,5 +66,5 @@ This project is made for practice of Flutter and to understand navigation betwee
 
 Author
 
-Sushil
+Sushil,Umesh
 Computer Science Engineering Student
